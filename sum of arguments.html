@@ -1,0 +1,27 @@
+<html>
+<head>
+    <title>Sum of arguments</title>
+</head>
+<body>
+    <h1>Sum of arguments</h1>
+    <p id="demo"></p>
+
+    <script>
+        function sumAll() {
+            var sum = 0;
+            for (var i = 0; i < arguments.length; i++) {
+                sum += arguments[i];
+            }
+            return sum;
+        }
+        document.getElementById("demo").innerHTML = "The sum is: " + sumAll(1, 123, 500, 115, 44, 88);
+        var sinValue = Math.sin(45);
+        var cosValue = Math.cos(45);
+        var tanValue = Math.tan(45);
+        
+        document.write("Sin 45 is: " + sinValue + "<br>");
+        document.write("Cos 45 is: " + cosValue + "<br>");
+        document.write("Tan 45 is: " + tanValue + "<br>");
+    </script>
+</body>
+</html>
